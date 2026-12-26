@@ -1,0 +1,16 @@
+{
+  "name": "arktech-desktop-browser-demo",
+  "productName": "ARKTECH Desktop Browser Demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent portfolio edition: isolated desktop web views and tested navigation",
+  "author": "ARKTECH SOLUTIONS",
+  "license": "UNLICENSED",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/nav.js && node --check src/tabs.js && node --check src/ui/toolbar.js"
+  },
+  "devDependencies": { "electron": "45.4.1" }
+}

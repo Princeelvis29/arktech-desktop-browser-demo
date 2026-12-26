@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARKTECH Desktop Browser Demo</title>
+<link rel="stylesheet" href="toolbar.css">
+</head>
+<body>
+<header><strong>ARKTECH <span>Browser Lab</span></strong><div><button id="new" type="button">+ Tab</button><button id="private" type="button">Private tab</button></div></header>
+<nav id="tabs" aria-label="Open tabs"></nav>
+<form id="navigation">
+  <button type="button" id="back" aria-label="Back">←</button><button type="button" id="forward" aria-label="Forward">→</button>
+  <button type="button" id="reload" aria-label="Reload">↻</button><button type="button" id="home">Home</button>
+  <input id="address" type="text" aria-label="Website or search" placeholder="Enter a website or search" autocomplete="off" maxlength="2048">
+  <button type="submit" class="go">Go</button>
+</form>
+<div id="status" role="status">Starting browser…</div>
+<script src="toolbar.js"></script>
+</body></html>

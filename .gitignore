@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+*.log
+*.pem
+*.p12
+*.jks
+.DS_Store
