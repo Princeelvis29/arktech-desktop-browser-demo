@@ -28,11 +28,11 @@ Use Node.js 24 and npm. The exact Electron dependency is recorded in package.jso
 ```bash
 npm run check
 npm test
-npm install
+npm ci
 npm start
 ```
 
-The first two commands need no external dependencies. Installing Electron requires network access. The desktop runtime must be smoke-tested locally before describing the application as verified on a particular OS. No installer or signed release is included.
+The first two commands need no external dependencies. Installing Electron requires network access. Windows runtime smoke-tested with Node.js 24.24.0, npm 11.21.3 and Electron 45.4.1. Manual verification covered the homepage, external navigation, multiple tabs, tab switching, tab closing and private-labelled tabs. No installer or signed release is included.
 
 ## Review scope
 
